@@ -29,10 +29,14 @@ This project performs Exploratory Data Analysis (EDA) on the Titanic passenger d
 7. Correlation analysis and visualizations.
 
 ## Key Findings
-- Female passengers had a higher survival rate than male passengers.
-- First-class passengers had a higher survival rate than third-class passengers.
-- Survival rates varied across age groups.
 
+1. **Survival by Gender:** Female passengers had a survival rate of 73.88%, significantly higher than male passengers at 21.99%.
+
+2. **Survival by Passenger Class:** First-class passengers had the highest survival rate at 64.11%, followed by second-class passengers at 50.61% and third-class passengers at 26.00%.
+
+3. **Survival by Age Group:** Children had the highest survival rate at 57.35%, followed by teenagers at 44.78%, adults at 40.33%, middle-aged passengers at 38.89%, and senior passengers at 23.81%.
+
+These findings show patterns in Titanic passenger survival based on gender, passenger class, and age. They describe associations and do not establish causation.
 ## Project File
 `Titanic_Exploratory_Data_Analysis.ipynb`
 
